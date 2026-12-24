@@ -1,0 +1,90 @@
+{
+"site.glb#ground": {
+"file": "lm/ground.webp",
+"intensity": 1.142
+},
+"site.glb#groundN": {
+"file": "lm/groundN.webp",
+"intensity": 1.0778
+},
+"site.glb#n1": {
+"file": "lm/n1.webp",
+"intensity": 1.1756
+},
+"site.glb#n2": {
+"file": "lm/n2.webp",
+"intensity": 1.1786
+},
+"site.glb#r1": {
+"file": "lm/r1.webp",
+"intensity": 1.211
+},
+"site.glb#r2": {
+"file": "lm/r2.webp",
+"intensity": 1.1875
+},
+"unit_16-1.glb": {
+"file": "lm/unit_16-1.webp",
+"intensity": 2.1211
+},
+"unit_16-10.glb": {
+"file": "lm/unit_16-10.webp",
+"intensity": 2.0957
+},
+"unit_16-18.glb": {
+"file": "lm/unit_16-18.webp",
+"intensity": 1.6929
+},
+"unit_16-19.glb": {
+"file": "lm/unit_16-19.webp",
+"intensity": 1.8426
+},
+"unit_16-2.glb": {
+"file": "lm/unit_16-2.webp",
+"intensity": 1.8859
+},
+"unit_16-20.glb": {
+"file": "lm/unit_16-20.webp",
+"intensity": 1.5922
+},
+"unit_16-21.glb": {
+"file": "lm/unit_16-21.webp",
+"intensity": 1.5739
+},
+"unit_16-22.glb": {
+"file": "lm/unit_16-22.webp",
+"intensity": 1.6859
+},
+"unit_16-23.glb": {
+"file": "lm/unit_16-23.webp",
+"intensity": 1.7244
+},
+"unit_16-3.glb": {
+"file": "lm/unit_16-3.webp",
+"intensity": 1.8511
+},
+"unit_16-4.glb": {
+"file": "lm/unit_16-4.webp",
+"intensity": 1.8467
+},
+"unit_16-5.glb": {
+"file": "lm/unit_16-5.webp",
+"intensity": 1.8313
+},
+"unit_16-6.glb": {
+"file": "lm/unit_16-6.webp",
+"intensity": 1.8468
+},
+"unit_16-7.glb": {
+"file": "lm/unit_16-7.webp",
+"intensity": 1.8338
+},
+"unit_16-8.glb": {
+"file": "lm/unit_16-8.webp",
+"intensity": 1.837
+},
+"unit_16-9.glb": {
+"file": "lm/unit_16-9.webp",
+"intensity": 1.8595
+}
+}

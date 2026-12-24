@@ -1,0 +1,1077 @@
+{
+ "brick": {
+  "map": "brick_col.webp",
+  "normalMap": "brick_nrm.webp",
+  "roughnessMap": "brick_rgh.webp",
+  "size": [
+   2.4,
+   2.4
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.3965,
+   0.1878,
+   0.1151
+  ]
+ },
+ "brick_stretcher": {
+  "map": "brick_stretcher_col.webp",
+  "normalMap": "brick_stretcher_nrm.webp",
+  "roughnessMap": "brick_stretcher_rgh.webp",
+  "size": [
+   2.62,
+   2.4
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.4513,
+   0.2316,
+   0.1437
+  ]
+ },
+ "brick_small": {
+  "map": "brick_small_col.webp",
+  "normalMap": "brick_small_nrm.webp",
+  "roughnessMap": "brick_small_rgh.webp",
+  "size": [
+   1.56,
+   1.568
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.4178,
+   0.2023,
+   0.1304
+  ]
+ },
+ "concrete_ceiling": {
+  "map": "concrete_ceiling_col.webp",
+  "normalMap": "concrete_ceiling_nrm.webp",
+  "roughnessMap": "concrete_ceiling_rgh.webp",
+  "size": [
+   6.0,
+   4.8
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.8,
+  "avg": [
+   0.367,
+   0.3618,
+   0.3127
+  ]
+ },
+ "concrete_wall": {
+  "map": "concrete_wall_col.webp",
+  "normalMap": "concrete_wall_nrm.webp",
+  "roughnessMap": "concrete_wall_rgh.webp",
+  "size": [
+   1.2,
+   2.4
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.9,
+  "avg": [
+   0.3672,
+   0.3576,
+   0.3134
+  ]
+ },
+ "screed": {
+  "map": "screed_col.webp",
+  "normalMap": "screed_nrm.webp",
+  "roughnessMap": "screed_rgh.webp",
+  "size": [
+   2.4,
+   2.4
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.6,
+  "avg": [
+   0.3682,
+   0.3642,
+   0.3389
+  ]
+ },
+ "stucco_taupe": {
+  "map": "stucco_taupe_col.webp",
+  "normalMap": "stucco_nrm.webp",
+  "roughnessMap": "stucco_taupe_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.8,
+  "avg": [
+   0.3524,
+   0.2751,
+   0.2187
+  ]
+ },
+ "stucco_brown": {
+  "map": "stucco_brown_col.webp",
+  "normalMap": "stucco_nrm.webp",
+  "roughnessMap": "stucco_brown_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.8,
+  "avg": [
+   0.1485,
+   0.0946,
+   0.0525
+  ]
+ },
+ "stucco_white": {
+  "map": "stucco_white_col.webp",
+  "normalMap": "stucco_nrm.webp",
+  "roughnessMap": "stucco_white_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.7,
+  "avg": [
+   0.7416,
+   0.7185,
+   0.6281
+  ]
+ },
+ "stucco_beige": {
+  "map": "stucco_white_col.webp",
+  "normalMap": "stucco_nrm.webp",
+  "roughnessMap": "stucco_white_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#f4ece5",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.7,
+  "avg": [
+   0.6709,
+   0.6027,
+   0.4922
+  ]
+ },
+ "stucco_gable": {
+  "map": "stucco_white_col.webp",
+  "normalMap": "stucco_nrm.webp",
+  "roughnessMap": "stucco_white_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ab8c68",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.8,
+  "avg": [
+   0.302,
+   0.1884,
+   0.087
+  ]
+ },
+ "panel_white": {
+  "map": "panel_white_col.webp",
+  "normalMap": "panel_white_nrm.webp",
+  "roughnessMap": "panel_white_rgh.webp",
+  "size": [
+   1.25,
+   1.2
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.7741,
+   0.7744,
+   0.7743
+  ]
+ },
+ "paving": {
+  "map": "paving_col.webp",
+  "normalMap": "paving_nrm.webp",
+  "roughnessMap": "paving_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.3827,
+   0.3414,
+   0.2825
+  ]
+ },
+ "paving_dark": {
+  "map": "paving_dark_col.webp",
+  "normalMap": "paving_dark_nrm.webp",
+  "roughnessMap": "paving_dark_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.1817,
+   0.1492,
+   0.1096
+  ]
+ },
+ "asphalt": {
+  "map": "asphalt_col.webp",
+  "normalMap": "asphalt_nrm.webp",
+  "roughnessMap": "asphalt_rgh.webp",
+  "size": [
+   3.0,
+   3.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.9,
+  "avg": [
+   0.2417,
+   0.2167,
+   0.174
+  ]
+ },
+ "road_concrete": {
+  "map": "road_concrete_col.webp",
+  "normalMap": "road_concrete_nrm.webp",
+  "roughnessMap": "road_concrete_rgh.webp",
+  "size": [
+   1.22,
+   1.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.9,
+  "avg": [
+   0.3778,
+   0.3237,
+   0.2509
+  ]
+ },
+ "grass": {
+  "map": "grass_col.webp",
+  "normalMap": "grass_nrm.webp",
+  "roughnessMap": "grass_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#d6ffbe",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.0715,
+   0.1566,
+   0.0195
+  ]
+ },
+ "soil": {
+  "map": "soil_col.webp",
+  "normalMap": "soil_nrm.webp",
+  "roughnessMap": "soil_rgh.webp",
+  "size": [
+   1.2,
+   1.2
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.212,
+   0.1374,
+   0.0732
+  ]
+ },
+ "mulch": {
+  "map": "mulch_col.webp",
+  "normalMap": "mulch_nrm.webp",
+  "roughnessMap": "mulch_rgh.webp",
+  "size": [
+   1.2,
+   1.2
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.2,
+  "avg": [
+   0.0974,
+   0.0544,
+   0.0296
+  ]
+ },
+ "timber": {
+  "map": "timber_col.webp",
+  "normalMap": "timber_nrm.webp",
+  "roughnessMap": "timber_rgh.webp",
+  "size": [
+   0.56,
+   1.6
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.6,
+  "avg": [
+   0.6126,
+   0.4202,
+   0.2358
+  ]
+ },
+ "cardboard": {
+  "map": "cardboard_col.webp",
+  "normalMap": "cardboard_nrm.webp",
+  "roughnessMap": "cardboard_rgh.webp",
+  "size": [
+   0.6,
+   0.6
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.4,
+  "avg": [
+   0.4081,
+   0.2612,
+   0.1383
+  ]
+ },
+ "roof_membrane": {
+  "map": "roof_membrane_col.webp",
+  "normalMap": "roof_membrane_nrm.webp",
+  "roughnessMap": "roof_membrane_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.0743,
+   0.0816,
+   0.0933
+  ]
+ },
+ "retaining_white": {
+  "map": "retaining_white_col.webp",
+  "normalMap": "retaining_white_nrm.webp",
+  "roughnessMap": "retaining_white_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.1,
+  "avg": [
+   0.6961,
+   0.6771,
+   0.617
+  ]
+ },
+ "granite_step": {
+  "map": "granite_step_col.webp",
+  "normalMap": "granite_step_nrm.webp",
+  "roughnessMap": "granite_step_rgh.webp",
+  "size": [
+   1.0,
+   1.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.7,
+  "avg": [
+   0.1053,
+   0.1034,
+   0.0963
+  ]
+ },
+ "court_red": {
+  "map": "court_red_col.webp",
+  "normalMap": "court_red_nrm.webp",
+  "roughnessMap": "court_red_rgh.webp",
+  "size": [
+   1.0,
+   1.0
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.2579,
+   0.0699,
+   0.0463
+  ]
+ },
+ "vent": {
+  "map": "vent_col.webp",
+  "normalMap": "vent_nrm.webp",
+  "roughnessMap": "vent_rgh.webp",
+  "size": [
+   0.26,
+   0.25
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.5798,
+   0.5798,
+   0.5798
+  ]
+ },
+ "concrete_ring": {
+  "map": "concrete_wall_col.webp",
+  "normalMap": "concrete_wall_nrm.webp",
+  "roughnessMap": "concrete_wall_rgh.webp",
+  "size": [
+   1.2,
+   2.4
+  ],
+  "color": "#e3dddc",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.282,
+   0.2586,
+   0.2243
+  ]
+ },
+ "iron": {
+  "map": "iron_col.webp",
+  "normalMap": "iron_nrm.webp",
+  "roughnessMap": "iron_rgh.webp",
+  "size": [
+   0.3,
+   0.3
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0.35,
+  "normalScale": 1.0,
+  "avg": [
+   0.079,
+   0.0675,
+   0.0563
+  ]
+ },
+ "manhole_lid": {
+  "map": "manhole_lid_col.webp",
+  "normalMap": "manhole_lid_nrm.webp",
+  "roughnessMap": "manhole_lid_rgh.webp",
+  "size": [
+   0.82,
+   0.82
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.1737,
+   0.153,
+   0.1266
+  ]
+ },
+ "tactile": {
+  "map": "tactile_col.webp",
+  "normalMap": "tactile_nrm.webp",
+  "roughnessMap": "tactile_rgh.webp",
+  "size": [
+   0.3,
+   0.3
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.4626,
+   0.2642,
+   0.0559
+  ]
+ },
+ "tactile_dots": {
+  "map": "tactile_dots_col.webp",
+  "normalMap": "tactile_dots_nrm.webp",
+  "roughnessMap": "tactile_dots_rgh.webp",
+  "size": [
+   0.3,
+   0.3
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.4026,
+   0.2289,
+   0.0479
+  ]
+ },
+ "fence_mesh": {
+  "map": "fence_mesh_col.webp",
+  "normalMap": "fence_mesh_nrm.webp",
+  "size": [
+   0.5,
+   0.2
+  ],
+  "color": "#ffffff",
+  "roughness": 0.45,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "transparent": true,
+  "alphaTest": 0.02,
+  "depthWrite": false,
+  "side": "double",
+  "doubleSided": true,
+  "pattern": null,
+  "avg": [
+   0.7351,
+   0.6233,
+   0.3947
+  ]
+ },
+ "curb": {
+  "color": "#8f8a81",
+  "roughness": 0.92,
+  "metalness": 0,
+  "avg": [
+   0.2747,
+   0.2542,
+   0.2195
+  ]
+ },
+ "frame_dark": {
+  "color": "#302e2e",
+  "roughness": 0.42,
+  "metalness": 0,
+  "avg": [
+   0.0296,
+   0.0273,
+   0.0273
+  ],
+  "env": {
+   "diffuse": 0.95,
+   "specular": 0.55
+  }
+ },
+ "garage_dark": {
+  "color": "#2f2a28",
+  "roughness": 0.5,
+  "metalness": 0,
+  "avg": [
+   0.0284,
+   0.0232,
+   0.0212
+  ],
+  "env": {
+   "diffuse": 0.9,
+   "specular": 0.5
+  }
+ },
+ "door_dark": {
+  "color": "#312c29",
+  "roughness": 0.48,
+  "metalness": 0,
+  "avg": [
+   0.0307,
+   0.0252,
+   0.0222
+  ],
+  "env": {
+   "diffuse": 0.9,
+   "specular": 0.5
+  }
+ },
+ "steel": {
+  "color": "#b9bbbc",
+  "roughness": 0.3,
+  "metalness": 1.0,
+  "avg": [
+   0.4851,
+   0.4969,
+   0.5029
+  ]
+ },
+ "metal_white": {
+  "color": "#dcdedd",
+  "roughness": 0.45,
+  "metalness": 0,
+  "avg": [
+   0.7157,
+   0.7305,
+   0.7231
+  ]
+ },
+ "gas_yellow": {
+  "color": "#e0ad12",
+  "roughness": 0.45,
+  "metalness": 0,
+  "avg": [
+   0.7454,
+   0.4179,
+   0.006
+  ]
+ },
+ "door_white": {
+  "color": "#dfe1e0",
+  "roughness": 0.5,
+  "metalness": 0,
+  "avg": [
+   0.7379,
+   0.7529,
+   0.7454
+  ]
+ },
+ "radiator": {
+  "map": "radiator_col.webp",
+  "normalMap": "radiator_nrm.webp",
+  "size": [
+   0.04,
+   0.6
+  ],
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "metalness": 0,
+  "normalScale": 0.8,
+  "avg": [
+   0.72,
+   0.72,
+   0.7
+  ]
+ },
+ "pipe_red": {
+  "color": "#a3372d",
+  "roughness": 0.5,
+  "metalness": 0,
+  "avg": [
+   0.3663,
+   0.0382,
+   0.0262
+  ]
+ },
+ "pipe_blue": {
+  "color": "#33608f",
+  "roughness": 0.5,
+  "metalness": 0,
+  "avg": [
+   0.0331,
+   0.117,
+   0.2747
+  ]
+ },
+ "lamp_black": {
+  "color": "#18191b",
+  "roughness": 0.4,
+  "metalness": 0,
+  "avg": [
+   0.0091,
+   0.0097,
+   0.011
+  ]
+ },
+ "lamp_glass": {
+  "color": "#e6e9e7",
+  "roughness": 0.35,
+  "metalness": 0,
+  "avg": [
+   0.7913,
+   0.8148,
+   0.7991
+  ]
+ },
+ "fence_post": {
+  "color": "#dccba6",
+  "roughness": 0.45,
+  "metalness": 0,
+  "avg": [
+   0.7157,
+   0.5972,
+   0.3813
+  ]
+ },
+ "glass": {
+  "color": "#cfdcda",
+  "roughness": 0.03,
+  "metalness": 0,
+  "transparent": true,
+  "opacity": 0.16,
+  "avg": [
+   0.624,
+   0.7157,
+   0.7011
+  ]
+ },
+ "glass_rail": {
+  "color": "#c4dcd6",
+  "roughness": 0.04,
+  "metalness": 0,
+  "transparent": true,
+  "opacity": 0.2,
+  "avg": [
+   0.552,
+   0.7157,
+   0.6724
+  ]
+ },
+ "glass_canopy": {
+  "color": "#b9d2cd",
+  "roughness": 0.06,
+  "metalness": 0,
+  "transparent": true,
+  "opacity": 0.28,
+  "avg": [
+   0.4851,
+   0.6445,
+   0.6105
+  ]
+ },
+ "glass_roof": {
+  "color": "#d2c9ca",
+  "roughness": 0.05,
+  "metalness": 0,
+  "transparent": true,
+  "opacity": 0.25,
+  "avg": [
+   0.6445,
+   0.5841,
+   0.5906
+  ]
+ },
+ "glass_dark": {
+  "color": "#0c0d0f",
+  "roughness": 0.05,
+  "metalness": 0,
+  "glass": false,
+  "avg": [
+   0.0037,
+   0.004,
+   0.0048
+  ]
+ },
+ "glass_shell": {
+  "color": "#26272d",
+  "roughness": 0.04,
+  "metalness": 0.5,
+  "glass": false,
+  "avg": [
+   0.0194,
+   0.0203,
+   0.0262
+  ]
+ },
+ "leaf_purple": {
+  "map": "leaf_purple_col.webp",
+  "size": [
+   1,
+   1
+  ],
+  "color": "#ffffff",
+  "roughness": 0.9,
+  "metalness": 0,
+  "env": {
+   "diffuse": 1.0,
+   "specular": 0.12
+  },
+  "alphaTest": 0.4,
+  "doubleSided": true,
+  "side": "double",
+  "avg": [
+   0.0893,
+   0.0306,
+   0.0231
+  ]
+ },
+ "leaf_maple": {
+  "map": "leaf_maple_col.webp",
+  "size": [
+   1,
+   1
+  ],
+  "color": "#ffffff",
+  "roughness": 0.9,
+  "metalness": 0,
+  "env": {
+   "diffuse": 1.0,
+   "specular": 0.12
+  },
+  "alphaTest": 0.4,
+  "doubleSided": true,
+  "side": "double",
+  "avg": [
+   0.2728,
+   0.2336,
+   0.0289
+  ]
+ },
+ "leaf_thuja": {
+  "map": "leaf_thuja_col.webp",
+  "size": [
+   1,
+   1
+  ],
+  "color": "#ffffff",
+  "roughness": 0.95,
+  "metalness": 0,
+  "env": {
+   "diffuse": 1.0,
+   "specular": 0.08
+  },
+  "alphaTest": 0.4,
+  "doubleSided": true,
+  "side": "double",
+  "avg": [
+   0.0492,
+   0.111,
+   0.0186
+  ]
+ },
+ "leaf_shrub": {
+  "map": "leaf_shrub_col.webp",
+  "size": [
+   1,
+   1
+  ],
+  "color": "#ffffff",
+  "roughness": 0.9,
+  "metalness": 0,
+  "env": {
+   "diffuse": 1.0,
+   "specular": 0.12
+  },
+  "alphaTest": 0.4,
+  "doubleSided": true,
+  "side": "double",
+  "avg": [
+   0.0909,
+   0.152,
+   0.0217
+  ]
+ },
+ "bark": {
+  "color": "#5d5146",
+  "roughness": 0.95,
+  "metalness": 0,
+  "avg": [
+   0.1095,
+   0.0823,
+   0.0612
+  ]
+ },
+ "timber_post": {
+  "color": "#a9865c",
+  "roughness": 0.85,
+  "metalness": 0,
+  "avg": [
+   0.3968,
+   0.2384,
+   0.107
+  ]
+ },
+ "cable": {
+  "color": "#1c1c1d",
+  "roughness": 0.55,
+  "metalness": 0,
+  "avg": [
+   0.0116,
+   0.0116,
+   0.0123
+  ]
+ },
+ "bulb": {
+  "color": "#fff3dc",
+  "roughness": 0.4,
+  "metalness": 0,
+  "emissive": "#ffdca8",
+  "emissiveIntensity": 6,
+  "avg": [
+   0.8,
+   0.75,
+   0.62
+  ]
+ },
+ "road_paint": {
+  "color": "#cfcdc6",
+  "roughness": 0.85,
+  "metalness": 0,
+  "avg": [
+   0.62,
+   0.61,
+   0.57
+  ]
+ },
+ "plaster": {
+  "map": "plaster_col.webp",
+  "normalMap": "stucco_nrm.webp",
+  "size": [
+   2.6,
+   2.6
+  ],
+  "color": "#ffffff",
+  "roughness": 0.95,
+  "metalness": 0,
+  "normalScale": 0.35,
+  "avg": [
+   0.2884,
+   0.2971,
+   0.2478
+  ]
+ },
+ "insul_pack": {
+  "map": "insul_pack_col.webp",
+  "size": [
+   1.2,
+   0.24
+  ],
+  "color": "#ffffff",
+  "roughness": 0.28,
+  "metalness": 0,
+  "avg": [
+   0.458,
+   0.5861,
+   0.0396
+  ]
+ },
+ "mineral_wool": {
+  "map": "mineral_wool_col.webp",
+  "size": [
+   0.6,
+   0.6
+  ],
+  "color": "#ffffff",
+  "roughness": 1,
+  "metalness": 0,
+  "avg": [
+   0.476,
+   0.4339,
+   0.2562
+  ]
+ },
+ "frame_blue": {
+  "color": "#20262f",
+  "roughness": 0.4,
+  "metalness": 0,
+  "env": {
+   "diffuse": 1.0,
+   "specular": 0.7
+  },
+  "avg": [
+   0.015,
+   0.019,
+   0.028
+  ]
+ },
+ "handle": {
+  "color": "#161616",
+  "roughness": 0.35,
+  "metalness": 0,
+  "env": {
+   "diffuse": 0.4,
+   "specular": 0.5
+  },
+  "avg": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ "hatch": {
+  "color": "#b9b9b3",
+  "roughness": 0.6,
+  "metalness": 0,
+  "avg": [
+   0.48,
+   0.48,
+   0.45
+  ]
+ },
+ "paving_bike": {
+  "map": "paving_col.webp",
+  "normalMap": "paving_nrm.webp",
+  "roughnessMap": "paving_rgh.webp",
+  "size": [
+   2.0,
+   2.0
+  ],
+  "color": "#d8c6bf",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 1.0,
+  "avg": [
+   0.2628,
+   0.1928,
+   0.1472
+  ]
+ },
+ "threshold": {
+  "map": "concrete_wall_col.webp",
+  "normalMap": "concrete_wall_nrm.webp",
+  "roughnessMap": "concrete_wall_rgh.webp",
+  "size": [
+   1.2,
+   2.4
+  ],
+  "color": "#b9b6b0",
+  "roughness": 1,
+  "metalness": 0,
+  "normalScale": 0.9,
+  "avg": [
+   0.3672,
+   0.3576,
+   0.3134
+  ],
+  "env": {
+   "diffuse": 0.75,
+   "specular": 0.4
+  }
+ }
+}
